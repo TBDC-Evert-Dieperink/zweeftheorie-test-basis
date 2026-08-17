@@ -1,6 +1,6 @@
 <header class="site-header">
   <div class="container header-inner">
-    <a class="site-logo" href="{{ "/" | relURL }}">{{ .Site.Title }}</a>
+    <a class="site-logo" href="{{ site.Home.RelPermalink }}">{{ .Site.Title }}</a>
     <nav class="site-nav">
       {{ range .Site.Menus.main }}
         {{ if .HasChildren }}
