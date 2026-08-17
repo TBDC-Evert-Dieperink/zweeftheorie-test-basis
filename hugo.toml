@@ -1,0 +1,36 @@
+# Lokaal draait de site op '/'; bij de deploy injecteert de workflow
+# de echte URL via --baseURL. Hardcode hier dus nooit een domein.
+baseURL = '/'
+languageCode = 'nl'
+title = 'Zweeftheorie'
+theme = 'basis'
+
+[params]
+  description = 'Testwebsite voor de theoriecursus van de zweefvliegclub'
+  # Contactgegevens en andere herhaalde waarden horen hier, zodat ze
+  # op een plek te wijzigen zijn (gebruik shortcodes in content).
+
+[markup.goldmark.renderer]
+  # Sta inline HTML in Markdown toe (nodig voor custom blokken).
+  unsafe = true
+
+# ---------------------------------------------------------------------------
+# Het menu wordt automatisch opgebouwd vanuit de front matter van elke pagina.
+# Om een pagina in de navigatie te zetten, voeg je dit toe aan de front matter:
+#
+#   menu:
+#     main:
+#       weight: 10          # bepaalt de volgorde (laag = eerst)
+#
+# Voor een dropdown-pagina (kind van een sectie):
+#   menu:
+#     main:
+#       parent: "sectie-naam"
+#       weight: 21
+#
+# Voor een nieuwe sectie met dropdown (bovenste niveau):
+#   menu:
+#     main:
+#       identifier: "mijn-sectie"
+#       weight: 6
+# ---------------------------------------------------------------------------
