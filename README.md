@@ -4,6 +4,11 @@ Statische website, gebouwd met [Hugo](https://gohugo.io/). Elke push naar
 `main` wordt automatisch gebouwd en gepubliceerd via GitHub Pages
 (zie `.github/workflows/hugo.yml`). Na 1 à 2 minuten staat een wijziging live.
 
+> **Let op:** de workflows staan tijdelijk in [`setup/workflows/`](./setup/workflows/)
+> en moeten nog eenmalig naar `.github/workflows/` worden verplaatst;
+> zie [`setup/workflows/LEES-DIT.md`](./setup/workflows/LEES-DIT.md).
+> Tot die tijd wordt de site niet automatisch opnieuw gebouwd.
+
 ## Wijzigingen aanvragen met AI
 
 Open een [issue](../../issues) en beschrijf in gewone taal wat er anders
